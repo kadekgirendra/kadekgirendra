@@ -30,7 +30,7 @@
 <pre>
 ◈  Name         →  Jack
 ◈  Repositories →  13
-◈  Followers    →  11
+◈  Followers    →  10
 ◈  Following    →  13
 ◈  Contact      →  kadekgirendra@gmail.com
 </pre>
